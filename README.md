@@ -1,5 +1,6 @@
 # Atomic structure from STEM images (hackathon challenge 2.8)
-
+Demo video: https://youtu.be/-6agDM5vnuU
+Project summary: docs/Challenge 2.8 project summary.pdf
 Predicts the full 2D crystal structure (lattice, atom types, fractional coordinates) from a simulated 256x256 STEM image of a C2DB material.
 Dataset: `knc6/microscopygpt-c2db-stem` (3,155 train / 352 test images). The method fits candidate structures to the image with a forward STEM simulation, so every answer is a structure that renders to the image it was given.
 
